@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", (req, res) => {
-    res.send("CI/CD Pipeline with Docker is Working q!");
+    res.send("CI/CD Pipeline with Docker is Working ");
 });
 
 app.listen(3000, () => {
